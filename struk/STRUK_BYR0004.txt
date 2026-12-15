@@ -1,0 +1,21 @@
+==========================================
+            BIOSKOP NUSANTARA
+           STRUK PEMBAYARAN
+==========================================
+ID Bayar : BYR0004
+Tanggal  : 2026-12-09 03:45
+Pemesan  : Pollin
+Metode   : TUNAI
+------------------------------------------
+TKT0004  Laskar Pelangi Reborn
+         Studio 1 | 2026-12-20 13:00
+         Kursi A2 (REGULER)      Rp 50.000
+------------------------------------------
+Subtotal                         Rp 50.000
+Diskon member                        -Rp 0
+Biaya layanan                         Rp 0
+TOTAL                            Rp 50.000
+------------------------------------------
+Status   : LUNAS
+==========================================
+     Terima kasih, selamat menonton!
